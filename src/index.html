@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Головна — Student Projects Hub</title>
+  <!-- Метод 1: зовнішня таблиця стилів (основна для всіх сторінок) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Student Projects Hub</a>
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a class="nav__link nav__link--active" href="index.html" aria-current="page">Головна</a></li>
+          <li><a class="nav__link" href="pages/projects.html">Каталог</a></li>
+          <li><a class="nav__link" href="pages/article.html">Стаття</a></li>
+          <li><a class="nav__link" href="pages/contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">Облік студентських проєктів</h1>
+        <p class="hero__lead">Єдиний реєстр курсових, дипломних і наукових робіт кафедри: каталог, наукові керівники, рецензії та оцінки.</p>
+        <a class="btn" href="pages/projects.html">Перейти до каталогу</a>
+        <a class="btn btn--outline" href="pages/article.html">Читати статтю</a>
+      </div>
+      <img class="hero__img" src="assets/img/hero.svg" alt="Ілюстрація-заглушка головного банера" width="1200" height="360">
+    </section>
+
+    <section class="section" aria-labelledby="latest-title">
+      <h2 id="latest-title">Останні додані проєкти</h2>
+      <div class="card-grid">
+        <article class="card">
+          <img class="card__img" src="assets/img/project-1.svg" alt="Заглушка зображення проєкту «Система обліку відвідуваності»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Курсова</span>
+            <h3 class="card__title">Система обліку відвідуваності</h3>
+            <p class="card__text">Вебзастосунок для фіксації відвідуваності занять та формування звітів для кафедри.</p>
+            <a class="btn card__cta" href="pages/projects.html">Детальніше</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="assets/img/project-2.svg" alt="Заглушка зображення проєкту «Платформа рецензування робіт»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Дипломна</span>
+            <h3 class="card__title">Платформа рецензування робіт</h3>
+            <p class="card__text">Сервіс подання рецензій, виставлення оцінок та збереження історії зауважень.</p>
+            <a class="btn card__cta" href="pages/projects.html">Детальніше</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="assets/img/project-3.svg" alt="Заглушка зображення проєкту «Аналітика захищених проєктів»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Науковий</span>
+            <h3 class="card__title">Аналітика захищених проєктів</h3>
+            <p class="card__text">Інтерактивні діаграми динаміки захистів за роками та науковими керівниками.</p>
+            <a class="btn card__cta" href="pages/projects.html">Детальніше</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-title">
+      <h2 id="about-title">Про систему</h2>
+      <p>Student Projects Hub автоматизує облік студентських робіт і замінює ручне ведення таблиць зручним веб-інтерфейсом із розмежуванням ролей.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Student Projects Hub. Кафедра, КНУ.</p>
+      <p>Виконала: Вероніка Селезньова, група KI-24 · Лабораторна робота № 3</p>
+    </div>
+  </footer>
+</body>
+</html>
