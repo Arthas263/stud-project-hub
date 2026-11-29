@@ -123,8 +123,8 @@ h1 { font-size: clamp(1.75rem, 1.2rem + 2.5vw, 2.75rem); }
 ---
 
 ## 6. Гілка та коміти
-- Гілка: `lab03` — `[посилання на гілку]`
-- Коміт(и): `[посилання на коміт]`
+- Гілка: `lab03` — [lab03](https://github.com/Arthas263/stud-project-hub/tree/lab03)
+- Коміт(и): [68febcb](https://github.com/Arthas263/stud-project-hub/commit/68febcbb24ed2b9494b9e465e2205a33fcfe904c)
 
 Створені та змінені файли: `src/index.html`, `src/pages/{projects,article,contacts}.html`, `src/css/style.css`, `src/assets/img/*.svg`, `labs/lab03/report.md`.
 
