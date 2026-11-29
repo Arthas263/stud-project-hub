@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог проєктів — Student Projects Hub</title>
+  <!-- Метод 1: зовнішня таблиця стилів (основна для всіх сторінок) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- Метод 2: внутрішня таблиця стилів (<style> у <head>) — локальне правило лише для цієї сторінки -->
+  <style>
+    .catalog-intro { padding: 0.75rem 1rem; border-left: 4px solid var(--c-primary); background: #eff6ff; border-radius: 0 var(--radius) var(--radius) 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="../index.html">Student Projects Hub</a>
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="../index.html">Головна</a></li>
+          <li><a class="nav__link nav__link--active" href="projects.html" aria-current="page">Каталог</a></li>
+          <li><a class="nav__link" href="article.html">Стаття</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section" aria-labelledby="catalog-title">
+      <h1 id="catalog-title">Каталог проєктів</h1>
+      <p class="catalog-intro">Сітка карток автоматично підлаштовується під ширину екрана без жодного медіазапиту.</p>
+      <div class="card-grid">
+        <article class="card">
+          <img class="card__img" src="../assets/img/project-1.svg" alt="Заглушка зображення проєкту «Система обліку відвідуваності»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Курсова</span>
+            <h3 class="card__title">Система обліку відвідуваності</h3>
+            <p class="card__text">Вебзастосунок для фіксації відвідуваності занять та формування звітів для кафедри.</p>
+            <a class="btn card__cta" href="article.html">Детальніше</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/project-2.svg" alt="Заглушка зображення проєкту «Платформа рецензування робіт»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Дипломна</span>
+            <h3 class="card__title">Платформа рецензування робіт</h3>
+            <p class="card__text">Сервіс подання рецензій, виставлення оцінок та збереження історії зауважень.</p>
+            <a class="btn card__cta" href="article.html">Детальніше</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/project-3.svg" alt="Заглушка зображення проєкту «Аналітика захищених проєктів»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Науковий</span>
+            <h3 class="card__title">Аналітика захищених проєктів</h3>
+            <p class="card__text">Інтерактивні діаграми динаміки захистів за роками та науковими керівниками.</p>
+            <a class="btn card__cta" href="article.html">Детальніше</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/project-1.svg" alt="Заглушка зображення проєкту «Каталог тем для студентів»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Курсова</span>
+            <h3 class="card__title">Каталог тем для студентів</h3>
+            <p class="card__text">Єдиний реєстр запропонованих тем курсових із фільтрацією за викладачем.</p>
+            <a class="btn card__cta" href="article.html">Детальніше</a>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="../assets/img/project-2.svg" alt="Заглушка зображення проєкту «Модуль подання заявок»" width="480" height="270">
+          <div class="card__body">
+            <span class="badge">Дипломна</span>
+            <h3 class="card__title">Модуль подання заявок</h3>
+            <p class="card__text">Форма реєстрації нового проєкту з перевіркою даних на клієнті та сервері.</p>
+            <a class="btn card__cta" href="article.html">Детальніше</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Student Projects Hub. Кафедра, КНУ.</p>
+      <p>Виконала: Вероніка Селезньова, група KI-24 · Лабораторна робота № 3</p>
+    </div>
+  </footer>
+</body>
+</html>

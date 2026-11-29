@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти — Student Projects Hub</title>
+  <!-- Метод 1: зовнішня таблиця стилів (основна для всіх сторінок) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="../index.html">Student Projects Hub</a>
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="../index.html">Головна</a></li>
+          <li><a class="nav__link" href="projects.html">Каталог</a></li>
+          <li><a class="nav__link" href="article.html">Стаття</a></li>
+          <li><a class="nav__link nav__link--active" href="contacts.html" aria-current="page">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section" aria-labelledby="contacts-title">
+      <h1 id="contacts-title">Контакти</h1>
+      <!-- Метод 3: вбудований (inline) стиль — разове точкове оформлення одного елемента -->
+      <p class="page-note" style="font-style: italic;">Відповідаємо на звернення протягом трьох робочих днів.</p>
+      <div class="two-col">
+        <div>
+          <h2>Кафедра</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Параметр</th><th scope="col">Значення</th></tr></thead>
+              <tbody>
+                <tr><td>Адреса</td><td>м. Київ, вул. Володимирська, 64</td></tr>
+                <tr><td>Телефон</td><td>+380 44 000 00 00</td></tr>
+                <tr><td>E-mail</td><td>dept@example.edu.ua</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <form class="form" action="#" method="post">
+          <h2>Зворотний зв’язок</h2>
+          <div class="form__field">
+            <label for="f-name">Ім’я</label>
+            <input id="f-name" name="name" type="text" required>
+          </div>
+          <div class="form__field">
+            <label for="f-email">E-mail</label>
+            <input id="f-email" name="email" type="email" required>
+          </div>
+          <div class="form__field">
+            <label for="f-topic">Тема</label>
+            <select id="f-topic" name="topic">
+              <option>Питання щодо проєкту</option>
+              <option>Технічна проблема</option>
+              <option>Інше</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label for="f-msg">Повідомлення</label>
+            <textarea id="f-msg" name="message" rows="4" required></textarea>
+          </div>
+          <button class="btn" type="submit">Надіслати</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Student Projects Hub. Кафедра, КНУ.</p>
+      <p>Виконала: Вероніка Селезньова, група KI-24 · Лабораторна робота № 3</p>
+    </div>
+  </footer>
+</body>
+</html>

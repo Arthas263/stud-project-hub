@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стаття — Student Projects Hub</title>
+  <!-- Метод 1: зовнішня таблиця стилів (основна для всіх сторінок) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="../index.html">Student Projects Hub</a>
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="../index.html">Головна</a></li>
+          <li><a class="nav__link" href="projects.html">Каталог</a></li>
+          <li><a class="nav__link nav__link--active" href="article.html" aria-current="page">Стаття</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="article-layout">
+      <header class="article-head">
+        <h1>Як вести облік студентських проєктів</h1>
+        <p class="article-meta">Автор: Вероніка Селезньова · <time datetime="2026-11-29">29 листопада 2026</time></p>
+      </header>
+
+      <section class="article-section" aria-labelledby="s-intro">
+        <h2 id="s-intro">Вступ</h2>
+        <p>Облік студентських робіт у таблицях швидко стає неконтрольованим: версії розходяться, статуси застарівають, а рецензії губляться. Єдиний вебреєстр вирішує ці проблеми та робить процес прозорим для всіх учасників.</p>
+        <blockquote>
+          <p>Те, що не виміряно й не зафіксовано, не можна покращити.</p>
+          <cite>Народна мудрість управління</cite>
+        </blockquote>
+        <aside class="sidenote" aria-label="Виноска">
+          <span class="sidenote__title">Виноска 1</span>
+          Колонка тексту має ширину 70ch — це комфортні 60–75 символів у рядку.
+        </aside>
+      </section>
+
+      <section class="article-section" aria-labelledby="s-roles">
+        <h2 id="s-roles">Ролі користувачів</h2>
+        <h3>Основні ролі</h3>
+        <ul>
+          <li>Гість / студент — перегляд каталогу та подання заявок;</li>
+          <li>Викладач — рецензування й зміна статусів;</li>
+          <li>Адміністратор — керування довідниками.</li>
+        </ul>
+        <h3>Життєвий цикл проєкту</h3>
+        <ol>
+          <li>Подання заявки;</li>
+          <li>Затвердження керівником;</li>
+          <li>Виконання та рецензування;</li>
+          <li>Захист і виставлення оцінки.</li>
+        </ol>
+        <aside class="sidenote" aria-label="Виноска">
+          <span class="sidenote__title">Виноска 2</span>
+          Ролі відповідають сутностям <code>Teacher</code> та <code>Student</code> із технічного завдання.
+        </aside>
+      </section>
+
+      <section class="article-section" aria-labelledby="s-data">
+        <h2 id="s-data">Дані та схема</h2>
+        <figure>
+          <img src="../assets/img/article-figure.svg" alt="Схема-заглушка взаємодії сутностей системи" width="800" height="400">
+          <figcaption>Рис. 1. Узагальнена схема взаємодії сутностей (заглушка).</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Статус</th><th scope="col">Опис</th><th scope="col">Хто змінює</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>draft</td><td>Чернетка заявки</td><td>Студент</td></tr>
+              <tr><td>in_progress</td><td>Проєкт виконується</td><td>Викладач</td></tr>
+              <tr><td>review</td><td>На рецензуванні</td><td>Викладач</td></tr>
+              <tr><td>completed</td><td>Захищено</td><td>Викладач</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="sidenote" aria-label="Виноска">
+          <span class="sidenote__title">Виноска 3</span>
+          Таблиця міститься в контейнері з <code>overflow-x: auto</code>, тому не ламає макет на 360px.
+        </aside>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Student Projects Hub. Кафедра, КНУ.</p>
+      <p>Виконала: Вероніка Селезньова, група KI-24 · Лабораторна робота № 3</p>
+    </div>
+  </footer>
+</body>
+</html>
